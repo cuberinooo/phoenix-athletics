@@ -2,6 +2,7 @@ import React from 'react';
 import { managementData } from '../../data/managementData';
 import { ShieldCheck } from 'lucide-react';
 import SectionAnchor from '../common/SectionAnchor';
+import SnowyText from '../../seasonal/SnowyText';
 
 const Management = ({ t }) => {
   const currentLang = t.nav.home === 'Home' ? 'en' : 'de';
@@ -17,8 +18,8 @@ const Management = ({ t }) => {
                     <span>{t.management.title}</span>
                     <SectionAnchor id="management" />
                 </div>
-                <h2 className="text-slate-900 font-display text-4xl md:text-5xl font-extrabold uppercase tracking-tighter">
-                    {t.management.subtitle}
+                <h2 className="relative text-slate-900 font-display text-4xl md:text-5xl font-extrabold uppercase tracking-tighter">
+                    <SnowyText>{t.management.subtitle}</SnowyText>
                 </h2>
             </div>
             

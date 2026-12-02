@@ -1,10 +1,12 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Globe, ChevronRight } from 'lucide-react';
+import { Menu, X, Globe, ChevronRight, Snowflake } from 'lucide-react';
 import logo from '../../assets/logo.png';
+import useSeason from '../../seasonal/useSeason';
 
 const Navigation = ({ language, setLanguage, t, scrollToSection }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const season = useSeason();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -43,8 +45,13 @@ const Navigation = ({ language, setLanguage, t, scrollToSection }) => {
         isScrolled || isMenuOpen ? 'max-h-0' : 'max-h-20 border-b border-black/5'
       }`}>
         <div className="max-w-7xl mx-auto px-4 py-2 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-center">
-          <span className="font-display text-sm font-bold uppercase tracking-wider">
-            {t.announcement.text}
+          <span className="flex items-center gap-2 font-display text-sm font-bold uppercase tracking-wider">
+            {season && <Snowflake className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />}
+            {season
+              ? season.phase === 'newyear'
+                ? t.seasonal.announcementNewYear
+                : t.seasonal.announcementChristmas
+              : t.announcement.text}
           </span>
           <a 
             href="https://app.booklyfit.de/register?companyName=Phoenix%20Athletics"

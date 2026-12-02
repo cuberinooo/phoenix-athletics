@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Camera, ChevronLeft, ChevronRight, Play, X } from 'lucide-react';
 import SectionAnchor from '../common/SectionAnchor';
 import { galleryItems } from '../../data/galleryData';
+import SnowyText from '../../seasonal/SnowyText';
 
 const MOBILE_INITIAL = 8;
 
@@ -219,8 +220,8 @@ const Gallery = ({ t }) => {
             <span>{t.gallery.eyebrow}</span>
             <SectionAnchor id="gallery" />
           </div>
-          <h2 className="text-white font-display text-4xl md:text-5xl font-extrabold uppercase tracking-tighter">
-            {t.gallery.title}
+          <h2 className="relative text-white font-display text-4xl md:text-5xl font-extrabold uppercase tracking-tighter">
+            <SnowyText>{t.gallery.title}</SnowyText>
           </h2>
           <p className="text-slate-400 text-lg max-w-2xl mx-auto">{t.gallery.subtitle}</p>
         </div>

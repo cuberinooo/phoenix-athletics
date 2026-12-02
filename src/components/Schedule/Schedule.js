@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { Calendar, ExternalLink } from 'lucide-react';
 import SectionAnchor from '../common/SectionAnchor';
+import SnowyText from '../../seasonal/SnowyText';
 
 const BOOKLYFIT_SLUG = 'phoenix-athletics';
 const EMBED_SRC = 'https://app.booklyfit.de/embed.js';
@@ -36,8 +37,8 @@ const Schedule = ({ t }) => {
             <span>{t.schedule.title}</span>
             <SectionAnchor id="schedule" />
           </div>
-          <h2 className="text-slate-900 font-display text-4xl md:text-5xl font-extrabold uppercase tracking-tighter">
-            Push Your Limits
+          <h2 className="relative text-slate-900 font-display text-4xl md:text-5xl font-extrabold uppercase tracking-tighter">
+            <SnowyText>Push Your Limits</SnowyText>
           </h2>
         </div>
 

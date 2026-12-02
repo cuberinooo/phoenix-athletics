@@ -1,5 +1,10 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ChevronRight, ExternalLink } from 'lucide-react';
+import { ChevronRight, ExternalLink, Snowflake } from 'lucide-react';
+import useSeason from '../../seasonal/useSeason';
+import Snowfall from '../../seasonal/Snowfall';
+import SnowCap from '../../seasonal/SnowCap';
+import SnowDrift from '../../seasonal/SnowDrift';
+import NewYearCountdown from '../../seasonal/NewYearCountdown';
 
 const MEDIA = `${process.env.PUBLIC_URL}/media`;
 const SOURCES = {
@@ -19,6 +24,13 @@ function shouldPlayVideo() {
 const Hero = ({ t, scrollToSection }) => {
     const videoRef = useRef(null);
     const [isPlaying, setIsPlaying] = useState(false);
+    const season = useSeason();
+
+    const titleWords = t.hero.title.split(' ').map((word, i) => (
+        <span key={i} className={i === 1 ? 'text-primary block md:inline' : ''}>
+            {word}{' '}
+        </span>
+    ));
 
     useEffect(() => {
         const video = videoRef.current;
@@ -60,21 +72,35 @@ const Hero = ({ t, scrollToSection }) => {
             {/* Grit overlay for text contrast */}
             <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/85" />
 
+            {/* Seasonal layer (Dec 1 – Jan 6), client-only so prerendered HTML stays neutral */}
+            {season && <Snowfall sparkle={season.phase === 'newyear'} />}
+            {season && <SnowDrift />}
+
             {/* Content overlay */}
             <div className="relative z-20 h-full flex flex-col justify-center items-center text-center px-4 sm:px-6 lg:px-8">
                 <div className="max-w-4xl space-y-6">
-                    <h1 className="font-display text-5xl md:text-8xl font-extrabold text-white leading-none tracking-tighter animate-fade-in drop-shadow-2xl">
-                        {t.hero.title.split(' ').map((word, i) => (
-                            <span key={i} className={i === 1 ? "text-primary block md:inline" : ""}>
-                                {word}{' '}
-                            </span>
-                        ))}
+                    {season && (
+                        <p
+                            data-seasonal=""
+                            className="flex items-center justify-center gap-3 font-display text-sm md:text-base font-bold uppercase tracking-[0.3em] text-primary animate-fade-in"
+                        >
+                            <Snowflake className="w-4 h-4 animate-twinkle" aria-hidden="true" />
+                            {season.phase === 'newyear' ? t.seasonal.eyebrowNewYear : t.seasonal.eyebrowChristmas}
+                            <Snowflake className="w-4 h-4 animate-twinkle [animation-delay:1.2s]" aria-hidden="true" />
+                        </p>
+                    )}
+
+                    <h1 className="relative font-display text-5xl md:text-8xl font-extrabold text-white leading-none tracking-tighter animate-fade-in drop-shadow-2xl">
+                        {titleWords}
+                        {season && <SnowCap />}
                     </h1>
                     
                     <p className="font-sans text-lg md:text-2xl text-slate-300 font-medium tracking-wide max-w-2xl mx-auto animate-fade-in-delay">
                         {t.hero.subtitle}
                     </p>
-                    
+
+                    {season && <NewYearCountdown targetYear={season.targetYear} t={t.seasonal} />}
+
                     <div className="pt-8 flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-delay-2">
                         <a
                             href="https://app.booklyfit.de"
@@ -98,7 +124,7 @@ const Hero = ({ t, scrollToSection }) => {
             </div>
 
             {/* Scroll indicator */}
-            <div className="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 hidden md:block opacity-50">
+            <div className={`absolute ${season ? 'bottom-28' : 'bottom-10'} left-1/2 -translate-x-1/2 z-20 hidden md:block opacity-50`}>
                 <div className="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center p-1">
                     <div className="w-1 h-2 bg-white rounded-full animate-bounce" />
                 </div>

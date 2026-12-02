@@ -80,6 +80,11 @@ async function main() {
     const routes = Object.keys(routeMeta);
     for (const route of routes) {
       const page = await browser.newPage();
+      // Seasonal decorations are decided per visitor at runtime; keep them out
+      // of the snapshot so the baked HTML is season-neutral (hydration-safe).
+      await page.evaluateOnNewDocument(() => {
+        window.__PRERENDER__ = true;
+      });
       await page.goto(`http://127.0.0.1:${PORT}${route}`, { waitUntil: 'networkidle0' });
       await waitForRender(page);
 
@@ -93,6 +98,7 @@ async function main() {
           el.innerHTML = '';
         });
         document.querySelectorAll('script[data-booklyfit-embed]').forEach((s) => s.remove());
+        document.querySelectorAll('[data-seasonal]').forEach((el) => el.remove());
         // The hero picks its video source per device (orientation, reduced
         // motion, Save-Data) at runtime. Ship it source-less and hidden so the
         // poster shows until the client decides.

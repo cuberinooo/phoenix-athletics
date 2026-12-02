@@ -1,6 +1,7 @@
 import React from 'react';
 import { Instagram, Send } from 'lucide-react';
 import SectionAnchor from '../common/SectionAnchor';
+import SnowyText from '../../seasonal/SnowyText';
 
 const Contact = ({ t }) => {
   return (
@@ -14,8 +15,8 @@ const Contact = ({ t }) => {
             {t.contact.title}
             <SectionAnchor id="contact" />
           </h2>
-          <p className="text-slate-900 font-display text-4xl md:text-6xl font-extrabold uppercase tracking-tighter">
-            Ready to rise?
+          <p className="relative text-slate-900 font-display text-4xl md:text-6xl font-extrabold uppercase tracking-tighter">
+            <SnowyText>Ready to rise?</SnowyText>
           </p>
         </div>
         

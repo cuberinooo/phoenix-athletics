@@ -33,6 +33,16 @@ export const translations = {
             subtitle: 'Burn. Rise. Repeat.',
             cta: 'Join Our Movement'
         },
+        seasonal: {
+            eyebrowChristmas: 'Merry Fitmas',
+            eyebrowNewYear: 'Happy New Rep',
+            announcementChristmas: 'Merry Fitmas! Start the new year strong – grab your membership now.',
+            announcementNewYear: 'Happy New Rep! New year, new goals – train with us.',
+            countdownDays: '{n} days until {year}',
+            countdownDay: '1 day until {year}',
+            countdownHours: '{h} h {m} min until {year}',
+            newYearMessage: 'Happy New Rep {year}!'
+        },
         about: {
             title: 'Who We Are',
             subtitle: 'Who are we - and what do we actually do?',
@@ -146,6 +156,16 @@ export const translations = {
             title: 'Together We Rise!',
             subtitle: 'Burn. Rise. Repeat.',
             cta: 'Werde Teil der Community'
+        },
+        seasonal: {
+            eyebrowChristmas: 'Merry Fitmas',
+            eyebrowNewYear: 'Happy New Rep',
+            announcementChristmas: 'Merry Fitmas! Starte stark ins neue Jahr – sichere dir jetzt deine Mitgliedschaft.',
+            announcementNewYear: 'Happy New Rep! Neues Jahr, neue Ziele – trainiere mit uns.',
+            countdownDays: 'Noch {n} Tage bis {year}',
+            countdownDay: 'Noch 1 Tag bis {year}',
+            countdownHours: 'Noch {h} Std. {m} Min. bis {year}',
+            newYearMessage: 'Happy New Rep {year}!'
         },
         about: {
             title: 'Über Uns',

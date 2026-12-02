@@ -1,6 +1,7 @@
 import React from 'react';
 import { HelpCircle } from 'lucide-react';
 import SectionAnchor from '../common/SectionAnchor';
+import SnowyText from '../../seasonal/SnowyText';
 
 const FAQ = ({ t }) => {
   return (
@@ -12,8 +13,8 @@ const FAQ = ({ t }) => {
             <span>{t.faq.title}</span>
             <SectionAnchor id="faq" />
           </div>
-          <h2 className="text-slate-900 font-display text-4xl md:text-5xl font-extrabold uppercase tracking-tighter">
-            {t.faq.subtitle}
+          <h2 className="relative text-slate-900 font-display text-4xl md:text-5xl font-extrabold uppercase tracking-tighter">
+            <SnowyText>{t.faq.subtitle}</SnowyText>
           </h2>
         </div>
 

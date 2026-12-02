@@ -2,6 +2,7 @@ import React from 'react';
 import { coachesData } from '../../data/coachesData';
 import { Award } from 'lucide-react';
 import SectionAnchor from '../common/SectionAnchor';
+import SnowyText from '../../seasonal/SnowyText';
 
 // Typography mirrors the board cards (Management.js): centered, full bio in italic quotes.
 const CoachCard = ({ coach, currentLang }) => {
@@ -77,8 +78,8 @@ const Coaches = ({ t }) => {
             {t.coaches.title}
             <SectionAnchor id="coaches" />
           </h2>
-          <p className="text-slate-900 font-display text-4xl md:text-5xl font-extrabold uppercase tracking-tighter">
-            {t.coaches.subtitle}
+          <p className="relative text-slate-900 font-display text-4xl md:text-5xl font-extrabold uppercase tracking-tighter">
+            <SnowyText>{t.coaches.subtitle}</SnowyText>
           </p>
           <div className="w-24 h-1 bg-primary mx-auto" />
         </div>

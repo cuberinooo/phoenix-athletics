@@ -1,6 +1,7 @@
 import React from 'react';
 import { ExternalLink, HeartHandshake } from 'lucide-react';
 import SectionAnchor from '../common/SectionAnchor';
+import SnowyText from '../../seasonal/SnowyText';
 
 const DONATE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSeK95dNMyo5bWaKslI1i-iCogVctWK5sNf8_UOse7Bio5vPoQ/viewform?usp=sharing&ouid=116913291547917943971';
 
@@ -13,8 +14,8 @@ const Donate = ({ t }) => {
             {t.donate.eyebrow}
             <SectionAnchor id="donate" />
           </h2>
-          <p className="text-slate-900 font-display text-4xl md:text-6xl font-extrabold uppercase tracking-tighter">
-            {t.donate.title}
+          <p className="relative text-slate-900 font-display text-4xl md:text-6xl font-extrabold uppercase tracking-tighter">
+            <SnowyText>{t.donate.title}</SnowyText>
           </p>
         </div>
 

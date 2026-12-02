@@ -3,6 +3,7 @@ import mapImage from '../../assets/ulm-map.png';
 import heroImg1 from '../../assets/hero/06-back-logo-800.webp';
 import heroImg2 from '../../assets/hero/about-crew-800.webp';
 import SectionAnchor from '../common/SectionAnchor';
+import SnowyText from '../../seasonal/SnowyText';
 
 const About = ({ t }) => {
   return (
@@ -27,8 +28,8 @@ const About = ({ t }) => {
                 {t.about.title}
                 <SectionAnchor id="about" />
               </h2>
-              <h3 className="text-slate-900 font-display text-4xl md:text-5xl font-extrabold leading-tight">
-                {t.about.subtitle}
+              <h3 className="relative text-slate-900 font-display text-4xl md:text-5xl font-extrabold leading-tight">
+                <SnowyText>{t.about.subtitle}</SnowyText>
               </h3>
             </div>
             
