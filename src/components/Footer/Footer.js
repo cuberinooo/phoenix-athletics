@@ -48,6 +48,12 @@ const Footer = ({ t }) => {
               >
                 {t.imprint.title}
               </Link>
+              <Link 
+                to="/datenschutz" 
+                className="text-slate-500 hover:text-primary transition-colors text-sm font-medium uppercase tracking-wider"
+              >
+                {t.privacy.title}
+              </Link>
             </div>
           </div>
 

@@ -3,15 +3,21 @@ export const translations = {
         imprint: {
             title: 'Imprint',
             associationName: 'Association Name & Address',
-            paragraph: 'Information according to § 5 German Telemedia Act (TMG) and § 18 (2) State Media Treaty (MStV)',
+            paragraph: 'Information according to § 5 German Digital Services Act (DDG) and § 18 (2) State Media Treaty (MStV)',
             authorizedBoardMembers: 'Authorized Board Members',
             copyrightTitle: 'Copyright',
             copyrightText: 'All content and works created by the association on these pages are subject to German copyright law.\n' +
                 'Downloads and copies of this site are permitted for private, non-commercial use only.',
             liabilityForContentTitle: 'Liability for Content',
-            liabilityForContentText: 'As a service provider, we are responsible for our own content on these pages in accordance with § 7 (1) TMG and general legislation.\n' +
-                'However, according to §§ 8 to 10 TMG, we are not obligated to monitor transmitted or stored third-party information or to investigate circumstances indicating illegal activity.',
+            liabilityForContentText: 'As a service provider, we are responsible for our own content on these pages in accordance with § 7 (1) DDG and general legislation.\n' +
+                'However, according to §§ 8 to 10 DDG, we are not obligated to monitor transmitted or stored third-party information or to investigate circumstances indicating illegal activity.',
             registerEntryTitle: 'Register Entry',
+        },
+        privacy: {
+            title: 'Privacy Policy',
+            back: 'Back to Home',
+            updated: 'Last updated:',
+            languageNote: 'This privacy policy is provided in German; the German version is authoritative.'
         },
         footer: {
             bylaws: 'Bylaws',
@@ -24,6 +30,7 @@ export const translations = {
             coaches: 'Coaches',
             gallery: 'Gallery',
             schedule: 'Schedule',
+            findUs: 'Directions',
             faq: 'FAQ',
             donate: 'Support Us',
             contact: 'Contact'
@@ -77,6 +84,14 @@ export const translations = {
                     a: 'Everyone - beginners, returning athletes, competitors, and anyone in between. Every session is scaled to individual fitness levels, so it\'s doable no matter where you\'re starting from.'
                 },
                 {
+                    q: 'Where exactly is the entrance?',
+                    a: 'Our box is at Ehinger Straße 19, 89077 Ulm, in the inner courtyard, close to the "Ehinger Tor" public transport stop. The entrance is the dark glass door in the light stone frame. Ring at "Phoenix Athletics e.V." and go up to the 1st floor (OG 1). Our yellow banners hang on the balcony above.'
+                },
+                {
+                    q: 'Is there parking?',
+                    a: 'Yes. There are parking spaces and bike parking right at the building.'
+                },
+                {
                     q: 'How can I try a session or become a member?',
                     a: 'You can register or book directly through our Booklyfit booking system, linked at the top of this page, or reach out to us via email or Instagram.'
                 }
@@ -113,6 +128,45 @@ export const translations = {
             description: 'We\'re growing - our equipment, unfortunately, not quite as fast. As a donor or supporter, you help us provide better training conditions and new projects for our community.',
             cta: 'Support Us Now'
         },
+        findUs: {
+            eyebrow: 'Directions',
+            title: 'How to Find Our Box',
+            subtitle: 'Three things to look for and you\'re at the right door. No searching, no getting lost.',
+            floor: '1st floor (OG 1)',
+            courtyard: 'In the inner courtyard',
+            transit: 'Near the "Ehinger Tor" stop',
+            copy: 'Copy address',
+            copied: 'Copied!',
+            googleMaps: 'Google Maps',
+            appleMaps: 'Apple Maps',
+            parking: 'Parking on site',
+            bikes: 'Bike parking',
+            stepLabel: 'Step',
+            enlarge: 'Enlarge photo',
+            close: 'Close',
+            previous: 'Previous photo',
+            next: 'Next photo',
+            steps: [
+                {
+                    title: 'Look for the yellow banners',
+                    text: 'Walk into the inner courtyard at Ehinger Straße 19 and look up: our yellow Phoenix banners hang on the dark balcony on the 1st floor. That\'s us.',
+                    marker: 'Our box',
+                    alt: 'Building front with a dark balcony on the 1st floor and two yellow Phoenix Athletics banners'
+                },
+                {
+                    title: 'Go through this door',
+                    text: 'The entrance is the dark glass door in the light stone frame.',
+                    marker: 'Entrance',
+                    alt: 'Dark glass entrance door in a light stone frame, with a sidewalk sign and a bicycle next to it'
+                },
+                {
+                    title: 'Ring at Phoenix Athletics',
+                    text: 'Our doorbell is the one with the yellow "Phoenix Athletics e.V." label. You\'ll find it to the right of the door. Then go up to the 1st floor.',
+                    marker: 'Ring here',
+                    alt: 'Doorbell panel with the yellow label "Phoenix Athletics e.V." and the matching bell button'
+                }
+            ]
+        },
         announcement: {
             text: 'New: Our booking system is live!',
             cta: 'Register here',
@@ -124,18 +178,24 @@ export const translations = {
         imprint: {
             title: 'Impressum',
             associationName: 'Vereinsname & Anschrift',
-            paragraph: 'Angaben gemäß § 5 TMG und § 18 Abs. 2 MStV',
-            authorizedBoardMembers: 'Vereinsname & Anschrift',
+            paragraph: 'Angaben gemäß § 5 DDG und § 18 Abs. 2 MStV',
+            authorizedBoardMembers: 'Vertretungsberechtigter Vorstand',
             copyrightTitle: 'Urheberrecht',
             copyrightText: 'Die durch den Verein erstellten Inhalte und Werke auf diesen Seiten unterliegen\n' +
                 'dem deutschen Urheberrecht. Downloads und Kopien sind nur für den privaten,\n' +
                 'nicht kommerziellen Gebrauch gestattet.',
             liabilityForContentTitle: 'Haftung für Inhalte',
-            liabilityForContentText: 'Als Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene Inhalte auf\n' +
-                'diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG\n' +
+            liabilityForContentText: 'Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf\n' +
+                'diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG\n' +
                 'sind wir jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen\n' +
                 'zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.\n',
             registerEntryTitle: 'Registereintrag',
+        },
+        privacy: {
+            title: 'Datenschutz',
+            back: 'Zurück zur Startseite',
+            updated: 'Stand:',
+            languageNote: ''
         },
         footer: {
             bylaws: 'Satzung',
@@ -148,6 +208,7 @@ export const translations = {
             coaches: 'Coaches',
             gallery: 'Galerie',
             schedule: 'Kursplan',
+            findUs: 'Anfahrt',
             faq: 'FAQ',
             donate: 'Unterstützen',
             contact: 'Kontakt'
@@ -201,6 +262,14 @@ export const translations = {
                     a: 'Für jedes Fitnesslevel - von Anfänger/-innen über Wiedereinsteiger/-innen bis zu Wettkämpfer/-innen. Jede Einheit wird individuell skaliert, sodass sie unabhängig vom Ausgangsniveau machbar ist.'
                 },
                 {
+                    q: 'Wo genau ist der Eingang?',
+                    a: 'Unsere Box ist in der Ehinger Straße 19, 89077 Ulm, im Innenhof, ganz in der Nähe der ÖPNV-Haltestelle „Ehinger Tor“. Der Eingang ist die dunkle Glastür im hellen Steinrahmen. Klingle bei „Phoenix Athletics e.V.“ und geh hoch ins 1. Obergeschoss (OG 1). Unsere gelben Banner hängen oben am Balkon.'
+                },
+                {
+                    q: 'Gibt es Parkplätze?',
+                    a: 'Ja. Direkt am Gebäude gibt es Parkplätze und Fahrradstellplätze.'
+                },
+                {
                     q: 'Wie kann ich ein Probetraining machen oder Mitglied werden?',
                     a: 'Du kannst dich direkt über unser Booklyfit-Buchungssystem registrieren oder eine Einheit buchen, verlinkt oben auf der Seite - oder uns per E-Mail oder Instagram kontaktieren.'
                 }
@@ -236,6 +305,45 @@ export const translations = {
             title: 'Hilf uns, Phoenix Athletics auszubauen!',
             description: 'Wir wachsen – unser Equipment leider nicht ganz so schnell. Als Förderer oder mit einer Spende hilfst du uns, bessere Trainingsbedingungen und neue Projekte für unsere Community zu schaffen.',
             cta: 'Jetzt unterstützen'
+        },
+        findUs: {
+            eyebrow: 'Anfahrt',
+            title: 'So findest du unsere Box',
+            subtitle: 'Drei Dinge, auf die du achten musst, und du stehst vor der richtigen Tür. Kein Suchen, kein Verlaufen.',
+            floor: '1. Obergeschoss (OG 1)',
+            courtyard: 'Im Innenhof',
+            transit: 'Nähe Haltestelle „Ehinger Tor“',
+            copy: 'Adresse kopieren',
+            copied: 'Kopiert!',
+            googleMaps: 'Google Maps',
+            appleMaps: 'Apple Maps',
+            parking: 'Parkplätze vor Ort',
+            bikes: 'Fahrradstellplätze',
+            stepLabel: 'Schritt',
+            enlarge: 'Foto vergrößern',
+            close: 'Schließen',
+            previous: 'Vorheriges Foto',
+            next: 'Nächstes Foto',
+            steps: [
+                {
+                    title: 'Halte Ausschau nach den gelben Bannern',
+                    text: 'Geh in der Ehinger Straße 19 in den Innenhof und schau nach oben: Unsere gelben Phoenix-Banner hängen am dunklen Balkon im 1. OG. Da sind wir.',
+                    marker: 'Unsere Box',
+                    alt: 'Hausfassade mit dunklem Balkon im 1. OG und zwei gelben Phoenix-Athletics-Bannern'
+                },
+                {
+                    title: 'Durch diese Tür',
+                    text: 'Der Eingang ist die dunkle Glastür im hellen Steinrahmen.',
+                    marker: 'Eingang',
+                    alt: 'Dunkle Glas-Eingangstür im hellen Steinrahmen, daneben ein Aufsteller und ein Fahrrad'
+                },
+                {
+                    title: 'Bei Phoenix Athletics klingeln',
+                    text: 'Unsere Klingel ist die mit dem gelben Schild „Phoenix Athletics e.V.“. Du findest sie rechts neben der Tür. Danach geh hoch ins 1. OG.',
+                    marker: 'Hier klingeln',
+                    alt: 'Klingelanlage mit dem gelben Schild „Phoenix Athletics e.V.“ und dem passenden Klingelknopf'
+                }
+            ]
         },
         announcement: {
             text: 'Neu: Unser Buchungssystem ist online!',

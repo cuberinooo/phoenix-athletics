@@ -30,14 +30,14 @@ export default function Imprint() {
                 scrollToSection={scrollToSection}
             />
             
-            <main className="flex-grow pt-32 pb-20 px-4">
+            <main className="flex-grow pt-48 pb-20 px-4">
                 <div className="max-w-4xl mx-auto">
                     <button 
                         onClick={() => navigate('/')}
                         className="group flex items-center gap-2 text-slate-500 hover:text-primary transition-colors mb-8 font-display text-sm font-bold uppercase tracking-widest"
                     >
                         <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-                        Back to Home
+                        {t.privacy.back}
                     </button>
 
                     <h1 className="font-display text-4xl md:text-6xl font-extrabold uppercase tracking-tighter mb-12 text-slate-900">
