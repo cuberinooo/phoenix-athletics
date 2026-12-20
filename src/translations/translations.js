@@ -3,15 +3,21 @@ export const translations = {
         imprint: {
             title: 'Imprint',
             associationName: 'Association Name & Address',
-            paragraph: 'Information according to § 5 German Telemedia Act (TMG) and § 18 (2) State Media Treaty (MStV)',
+            paragraph: 'Information according to § 5 German Digital Services Act (DDG) and § 18 (2) State Media Treaty (MStV)',
             authorizedBoardMembers: 'Authorized Board Members',
             copyrightTitle: 'Copyright',
             copyrightText: 'All content and works created by the association on these pages are subject to German copyright law.\n' +
                 'Downloads and copies of this site are permitted for private, non-commercial use only.',
             liabilityForContentTitle: 'Liability for Content',
-            liabilityForContentText: 'As a service provider, we are responsible for our own content on these pages in accordance with § 7 (1) TMG and general legislation.\n' +
-                'However, according to §§ 8 to 10 TMG, we are not obligated to monitor transmitted or stored third-party information or to investigate circumstances indicating illegal activity.',
+            liabilityForContentText: 'As a service provider, we are responsible for our own content on these pages in accordance with § 7 (1) DDG and general legislation.\n' +
+                'However, according to §§ 8 to 10 DDG, we are not obligated to monitor transmitted or stored third-party information or to investigate circumstances indicating illegal activity.',
             registerEntryTitle: 'Register Entry',
+        },
+        privacy: {
+            title: 'Privacy Policy',
+            back: 'Back to Home',
+            updated: 'Last updated:',
+            languageNote: 'This privacy policy is provided in German; the German version is authoritative.'
         },
         footer: {
             bylaws: 'Bylaws',
@@ -170,18 +176,24 @@ export const translations = {
         imprint: {
             title: 'Impressum',
             associationName: 'Vereinsname & Anschrift',
-            paragraph: 'Angaben gemäß § 5 TMG und § 18 Abs. 2 MStV',
-            authorizedBoardMembers: 'Vereinsname & Anschrift',
+            paragraph: 'Angaben gemäß § 5 DDG und § 18 Abs. 2 MStV',
+            authorizedBoardMembers: 'Vertretungsberechtigter Vorstand',
             copyrightTitle: 'Urheberrecht',
             copyrightText: 'Die durch den Verein erstellten Inhalte und Werke auf diesen Seiten unterliegen\n' +
                 'dem deutschen Urheberrecht. Downloads und Kopien sind nur für den privaten,\n' +
                 'nicht kommerziellen Gebrauch gestattet.',
             liabilityForContentTitle: 'Haftung für Inhalte',
-            liabilityForContentText: 'Als Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene Inhalte auf\n' +
-                'diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG\n' +
+            liabilityForContentText: 'Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf\n' +
+                'diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG\n' +
                 'sind wir jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen\n' +
                 'zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.\n',
             registerEntryTitle: 'Registereintrag',
+        },
+        privacy: {
+            title: 'Datenschutz',
+            back: 'Zurück zur Startseite',
+            updated: 'Stand:',
+            languageNote: ''
         },
         footer: {
             bylaws: 'Satzung',

@@ -17,6 +17,10 @@ const routeMeta = {
     description:
       'Phoenix Athletics e.V. - Dein gemeinnütziger Sportverein für Functional Fitness in Neu-Ulm & Ulm. Training für jedes Level, Coaches, Kursplan und FAQ.',
   },
+  '/datenschutz': {
+    title: 'Datenschutzerklärung - Phoenix Athletics e.V.',
+    description: 'Datenschutzerklärung von Phoenix Athletics e.V., Neu-Ulm: Hosting, Kursplan, Mitgliedschaft und deine Rechte nach DSGVO.',
+  },
   '/imprint': {
     title: 'Impressum - Phoenix Athletics e.V.',
     description: 'Impressum und rechtliche Angaben zu Phoenix Athletics e.V., Neu-Ulm.',
