@@ -9,6 +9,7 @@ import Footer from '../components/Footer/Footer';
 import Coaches from '../components/Coaches/Coaches';
 import Gallery from '../components/Gallery/Gallery';
 import FAQ from '../components/FAQ/FAQ';
+import FindUs from '../components/FindUs/FindUs';
 import Donate from '../components/Donate/Donate';
 import { translations } from '../translations/translations';
 
@@ -55,6 +56,7 @@ const Home = () => {
                 <Coaches t={t} />
                 <Gallery t={t} />
                 <Schedule t={t} />
+                <FindUs t={t} />
                 <FAQ t={t} />
                 <Donate t={t} />
                 <Contact t={t} />

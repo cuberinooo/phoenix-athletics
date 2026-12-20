@@ -24,6 +24,7 @@ export const translations = {
             coaches: 'Coaches',
             gallery: 'Gallery',
             schedule: 'Schedule',
+            findUs: 'Directions',
             faq: 'FAQ',
             donate: 'Support Us',
             contact: 'Contact'
@@ -77,6 +78,14 @@ export const translations = {
                     a: 'Everyone - beginners, returning athletes, competitors, and anyone in between. Every session is scaled to individual fitness levels, so it\'s doable no matter where you\'re starting from.'
                 },
                 {
+                    q: 'Where exactly is the entrance?',
+                    a: 'At Curd-Jürgens-Str. 23, 89231 Neu-Ulm. The entrance is the dark glass door in the light stone frame. Ring at "Phoenix Athletics e.V." and go up to the 1st floor (OG 1). Our yellow banners hang on the balcony above.'
+                },
+                {
+                    q: 'Is there parking?',
+                    a: 'Yes. There are parking spaces and bike parking right at the building.'
+                },
+                {
                     q: 'How can I try a session or become a member?',
                     a: 'You can register or book directly through our Booklyfit booking system, linked at the top of this page, or reach out to us via email or Instagram.'
                 }
@@ -113,6 +122,43 @@ export const translations = {
             description: 'We\'re growing - our equipment, unfortunately, not quite as fast. As a donor or supporter, you help us provide better training conditions and new projects for our community.',
             cta: 'Support Us Now'
         },
+        findUs: {
+            eyebrow: 'Directions',
+            title: 'How to Find Us',
+            subtitle: 'Three things to look for and you\'re at the right door. No searching, no getting lost.',
+            floor: '1st floor (OG 1)',
+            copy: 'Copy address',
+            copied: 'Copied!',
+            googleMaps: 'Google Maps',
+            appleMaps: 'Apple Maps',
+            parking: 'Parking on site',
+            bikes: 'Bike parking',
+            stepLabel: 'Step',
+            enlarge: 'Enlarge photo',
+            close: 'Close',
+            previous: 'Previous photo',
+            next: 'Next photo',
+            steps: [
+                {
+                    title: 'Look for the yellow banners',
+                    text: 'Coming from the street, look up: our yellow Phoenix banners hang on the dark balcony on the 1st floor. That\'s us.',
+                    marker: 'Our box',
+                    alt: 'Building front with a dark balcony on the 1st floor and two yellow Phoenix Athletics banners'
+                },
+                {
+                    title: 'Go through this door',
+                    text: 'The entrance is the dark glass door in the light stone frame.',
+                    marker: 'Entrance',
+                    alt: 'Dark glass entrance door in a light stone frame, with a sidewalk sign and a bicycle next to it'
+                },
+                {
+                    title: 'Ring at Phoenix Athletics',
+                    text: 'The doorbell panel is to the right of the door. Press the button next to the yellow "Phoenix Athletics e.V." label, then go up to the 1st floor.',
+                    marker: 'Ring here',
+                    alt: 'Doorbell panel with the yellow label "Phoenix Athletics e.V." and the matching bell button'
+                }
+            ]
+        },
         announcement: {
             text: 'New: Our booking system is live!',
             cta: 'Register here',
@@ -148,6 +194,7 @@ export const translations = {
             coaches: 'Coaches',
             gallery: 'Galerie',
             schedule: 'Kursplan',
+            findUs: 'Anfahrt',
             faq: 'FAQ',
             donate: 'Unterstützen',
             contact: 'Kontakt'
@@ -201,6 +248,14 @@ export const translations = {
                     a: 'Für jedes Fitnesslevel - von Anfänger/-innen über Wiedereinsteiger/-innen bis zu Wettkämpfer/-innen. Jede Einheit wird individuell skaliert, sodass sie unabhängig vom Ausgangsniveau machbar ist.'
                 },
                 {
+                    q: 'Wo genau ist der Eingang?',
+                    a: 'In der Curd-Jürgens-Str. 23, 89231 Neu-Ulm. Der Eingang ist die dunkle Glastür im hellen Steinrahmen. Klingle bei „Phoenix Athletics e.V.“ und geh hoch ins 1. Obergeschoss (OG 1). Unsere gelben Banner hängen oben am Balkon.'
+                },
+                {
+                    q: 'Gibt es Parkplätze?',
+                    a: 'Ja. Direkt am Gebäude gibt es Parkplätze und Fahrradstellplätze.'
+                },
+                {
                     q: 'Wie kann ich ein Probetraining machen oder Mitglied werden?',
                     a: 'Du kannst dich direkt über unser Booklyfit-Buchungssystem registrieren oder eine Einheit buchen, verlinkt oben auf der Seite - oder uns per E-Mail oder Instagram kontaktieren.'
                 }
@@ -236,6 +291,43 @@ export const translations = {
             title: 'Hilf uns, Phoenix Athletics auszubauen!',
             description: 'Wir wachsen – unser Equipment leider nicht ganz so schnell. Als Förderer oder mit einer Spende hilfst du uns, bessere Trainingsbedingungen und neue Projekte für unsere Community zu schaffen.',
             cta: 'Jetzt unterstützen'
+        },
+        findUs: {
+            eyebrow: 'Anfahrt',
+            title: 'So findest du uns',
+            subtitle: 'Drei Dinge, auf die du achten musst, und du stehst vor der richtigen Tür. Kein Suchen, kein Verlaufen.',
+            floor: '1. Obergeschoss (OG 1)',
+            copy: 'Adresse kopieren',
+            copied: 'Kopiert!',
+            googleMaps: 'Google Maps',
+            appleMaps: 'Apple Maps',
+            parking: 'Parkplätze vor Ort',
+            bikes: 'Fahrradstellplätze',
+            stepLabel: 'Schritt',
+            enlarge: 'Foto vergrößern',
+            close: 'Schließen',
+            previous: 'Vorheriges Foto',
+            next: 'Nächstes Foto',
+            steps: [
+                {
+                    title: 'Halte Ausschau nach den gelben Bannern',
+                    text: 'Schau von der Straße aus nach oben: Unsere gelben Phoenix-Banner hängen am dunklen Balkon im 1. OG. Da sind wir.',
+                    marker: 'Unsere Box',
+                    alt: 'Hausfassade mit dunklem Balkon im 1. OG und zwei gelben Phoenix-Athletics-Bannern'
+                },
+                {
+                    title: 'Durch diese Tür',
+                    text: 'Der Eingang ist die dunkle Glastür im hellen Steinrahmen.',
+                    marker: 'Eingang',
+                    alt: 'Dunkle Glas-Eingangstür im hellen Steinrahmen, daneben ein Aufsteller und ein Fahrrad'
+                },
+                {
+                    title: 'Bei Phoenix Athletics klingeln',
+                    text: 'Die Klingelanlage ist rechts neben der Tür. Drück den Knopf neben dem gelben Schild „Phoenix Athletics e.V.“ und geh hoch ins 1. OG.',
+                    marker: 'Hier klingeln',
+                    alt: 'Klingelanlage mit dem gelben Schild „Phoenix Athletics e.V.“ und dem passenden Klingelknopf'
+                }
+            ]
         },
         announcement: {
             text: 'Neu: Unser Buchungssystem ist online!',

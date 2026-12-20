@@ -24,6 +24,7 @@ const Navigation = ({ language, setLanguage, t, scrollToSection }) => {
       coaches: 'coaches',
       gallery: 'gallery',
       schedule: 'schedule',
+      findUs: 'anfahrt',
       faq: 'faq',
       donate: 'donate',
       contact: 'contact'
@@ -85,7 +86,7 @@ const Navigation = ({ language, setLanguage, t, scrollToSection }) => {
           </div>
           
           {/* Desktop Menu */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden md:flex items-center gap-4 xl:gap-8">
             {Object.entries(t.nav).map(([key, value]) => (
               <button
                 key={key}
