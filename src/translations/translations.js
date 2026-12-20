@@ -85,7 +85,7 @@ export const translations = {
                 },
                 {
                     q: 'Where exactly is the entrance?',
-                    a: 'At Curd-Jürgens-Str. 23, 89231 Neu-Ulm. The entrance is the dark glass door in the light stone frame. Ring at "Phoenix Athletics e.V." and go up to the 1st floor (OG 1). Our yellow banners hang on the balcony above.'
+                    a: 'Our box is at Ehinger Straße 19, 89077 Ulm, in the inner courtyard, close to the "Ehinger Tor" public transport stop. The entrance is the dark glass door in the light stone frame. Ring at "Phoenix Athletics e.V." and go up to the 1st floor (OG 1). Our yellow banners hang on the balcony above.'
                 },
                 {
                     q: 'Is there parking?',
@@ -130,9 +130,11 @@ export const translations = {
         },
         findUs: {
             eyebrow: 'Directions',
-            title: 'How to Find Us',
+            title: 'How to Find Our Box',
             subtitle: 'Three things to look for and you\'re at the right door. No searching, no getting lost.',
             floor: '1st floor (OG 1)',
+            courtyard: 'In the inner courtyard',
+            transit: 'Near the "Ehinger Tor" stop',
             copy: 'Copy address',
             copied: 'Copied!',
             googleMaps: 'Google Maps',
@@ -147,7 +149,7 @@ export const translations = {
             steps: [
                 {
                     title: 'Look for the yellow banners',
-                    text: 'Coming from the street, look up: our yellow Phoenix banners hang on the dark balcony on the 1st floor. That\'s us.',
+                    text: 'Walk into the inner courtyard at Ehinger Straße 19 and look up: our yellow Phoenix banners hang on the dark balcony on the 1st floor. That\'s us.',
                     marker: 'Our box',
                     alt: 'Building front with a dark balcony on the 1st floor and two yellow Phoenix Athletics banners'
                 },
@@ -159,7 +161,7 @@ export const translations = {
                 },
                 {
                     title: 'Ring at Phoenix Athletics',
-                    text: 'The doorbell panel is to the right of the door. Press the button next to the yellow "Phoenix Athletics e.V." label, then go up to the 1st floor.',
+                    text: 'Our doorbell is the one with the yellow "Phoenix Athletics e.V." label. You\'ll find it to the right of the door. Then go up to the 1st floor.',
                     marker: 'Ring here',
                     alt: 'Doorbell panel with the yellow label "Phoenix Athletics e.V." and the matching bell button'
                 }
@@ -261,7 +263,7 @@ export const translations = {
                 },
                 {
                     q: 'Wo genau ist der Eingang?',
-                    a: 'In der Curd-Jürgens-Str. 23, 89231 Neu-Ulm. Der Eingang ist die dunkle Glastür im hellen Steinrahmen. Klingle bei „Phoenix Athletics e.V.“ und geh hoch ins 1. Obergeschoss (OG 1). Unsere gelben Banner hängen oben am Balkon.'
+                    a: 'Unsere Box ist in der Ehinger Straße 19, 89077 Ulm, im Innenhof, ganz in der Nähe der ÖPNV-Haltestelle „Ehinger Tor“. Der Eingang ist die dunkle Glastür im hellen Steinrahmen. Klingle bei „Phoenix Athletics e.V.“ und geh hoch ins 1. Obergeschoss (OG 1). Unsere gelben Banner hängen oben am Balkon.'
                 },
                 {
                     q: 'Gibt es Parkplätze?',
@@ -306,9 +308,11 @@ export const translations = {
         },
         findUs: {
             eyebrow: 'Anfahrt',
-            title: 'So findest du uns',
+            title: 'So findest du unsere Box',
             subtitle: 'Drei Dinge, auf die du achten musst, und du stehst vor der richtigen Tür. Kein Suchen, kein Verlaufen.',
             floor: '1. Obergeschoss (OG 1)',
+            courtyard: 'Im Innenhof',
+            transit: 'Nähe Haltestelle „Ehinger Tor“',
             copy: 'Adresse kopieren',
             copied: 'Kopiert!',
             googleMaps: 'Google Maps',
@@ -323,7 +327,7 @@ export const translations = {
             steps: [
                 {
                     title: 'Halte Ausschau nach den gelben Bannern',
-                    text: 'Schau von der Straße aus nach oben: Unsere gelben Phoenix-Banner hängen am dunklen Balkon im 1. OG. Da sind wir.',
+                    text: 'Geh in der Ehinger Straße 19 in den Innenhof und schau nach oben: Unsere gelben Phoenix-Banner hängen am dunklen Balkon im 1. OG. Da sind wir.',
                     marker: 'Unsere Box',
                     alt: 'Hausfassade mit dunklem Balkon im 1. OG und zwei gelben Phoenix-Athletics-Bannern'
                 },
@@ -335,7 +339,7 @@ export const translations = {
                 },
                 {
                     title: 'Bei Phoenix Athletics klingeln',
-                    text: 'Die Klingelanlage ist rechts neben der Tür. Drück den Knopf neben dem gelben Schild „Phoenix Athletics e.V.“ und geh hoch ins 1. OG.',
+                    text: 'Unsere Klingel ist die mit dem gelben Schild „Phoenix Athletics e.V.“. Du findest sie rechts neben der Tür. Danach geh hoch ins 1. OG.',
                     marker: 'Hier klingeln',
                     alt: 'Klingelanlage mit dem gelben Schild „Phoenix Athletics e.V.“ und dem passenden Klingelknopf'
                 }

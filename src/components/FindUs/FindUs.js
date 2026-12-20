@@ -6,6 +6,8 @@ import {
   Check,
   Car,
   Bike,
+  Bus,
+  DoorOpen,
   Building2,
   Maximize2,
   ChevronLeft,
@@ -15,8 +17,9 @@ import {
 import SectionAnchor from '../common/SectionAnchor';
 import SnowyText from '../../seasonal/SnowyText';
 
-const STREET = 'Curd-Jürgens-Str. 23';
-const CITY = '89231 Neu-Ulm';
+// Our box (the club's official address in the Impressum stays Curd-Jürgens-Str. 23, Neu-Ulm).
+const STREET = 'Ehinger Straße 19';
+const CITY = '89077 Ulm';
 const FULL_ADDRESS = `${STREET}, ${CITY}`;
 const MAPS_QUERY = encodeURIComponent(FULL_ADDRESS);
 const GOOGLE_MAPS = `https://www.google.com/maps/dir/?api=1&destination=${MAPS_QUERY}`;
@@ -80,8 +83,8 @@ const Marker = ({ x, y, size = 48, label, labelPos = 'right', text }) => (
     aria-hidden="true"
   >
     <span
-      className="absolute -translate-x-1/2 -translate-y-1/2 block rounded-full border-2 border-primary/70 animate-ping"
-      style={{ width: size, height: size }}
+      className="absolute block rounded-full border-2 border-primary/70 animate-ping"
+      style={{ width: size, height: size, marginLeft: -size / 2, marginTop: -size / 2 }}
     />
     <span
       className="absolute -translate-x-1/2 -translate-y-1/2 block rounded-full border-[3px] border-primary shadow-[0_0_0_2px_rgba(0,0,0,0.55)]"
@@ -306,7 +309,9 @@ const FindUs = ({ t }) => {
               <span className="block text-slate-300 text-lg">{CITY}</span>
               <span className="flex flex-wrap gap-2 pt-2">
                 {[
+                  { Icon: DoorOpen, label: f.courtyard },
                   { Icon: Building2, label: f.floor },
+                  { Icon: Bus, label: f.transit },
                   { Icon: Car, label: f.parking },
                   { Icon: Bike, label: f.bikes },
                 ].map(({ Icon, label }) => (
