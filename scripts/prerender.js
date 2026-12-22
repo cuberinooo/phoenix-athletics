@@ -110,6 +110,23 @@ async function main() {
           v.removeAttribute('src');
           v.className = v.className.replace('opacity-100', 'opacity-0');
         });
+
+        // JSX like `© {year} Phoenix` creates several neighbouring text nodes.
+        // Serialized to HTML they merge into one, and hydration then fails with
+        // React errors #425/#418/#423. Separate them with an empty comment, the
+        // same way ReactDOMServer does. Keep this last: removals above can make
+        // text nodes neighbours.
+        const walker = document.createTreeWalker(
+          document.getElementById('root'),
+          NodeFilter.SHOW_TEXT
+        );
+        const texts = [];
+        while (walker.nextNode()) texts.push(walker.currentNode);
+        texts.forEach((node) => {
+          if (node.nextSibling && node.nextSibling.nodeType === Node.TEXT_NODE) {
+            node.after(document.createComment(' '));
+          }
+        });
       });
 
       const html = await page.content();

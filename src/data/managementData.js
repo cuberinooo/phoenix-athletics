@@ -34,7 +34,6 @@ export const managementData = [
       de: 'Schatzmeister',
       en: 'Treasurer'
     },
-    image: '/assets/david.jpg',
     description: {
       de: 'David hat Bock auf Sport – am liebsten mit netten Leuten zusammen. Und das gibt es bei Phoenix Athletics. ' +
           'Ihm gefällt sehr, was die Gründer*innen des Vereins auf die Beine gestellt haben. Deshalb will er nicht nur an den Trainings teilnehmen, sondern aktiv helfen, den Verein weiterzuentwickeln. Daher engagiert sich David als Kassenwart.',

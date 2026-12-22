@@ -31,14 +31,24 @@ const Management = ({ t }) => {
                     >
                         <div className="relative mb-6">
                             <div className="w-32 h-32 rounded-full overflow-hidden border-2 border-primary group-hover:scale-105 transition-transform duration-300 shadow-md">
-                                <img 
-                                    src={person.image} 
-                                    alt={person.name}
-                                    className="w-full h-full object-cover grayscale group-hover:grayscale-0"
-                                    onError={(e) => {
-                                        e.target.src = `https://ui-avatars.com/api/?name=${person.name}&size=300&background=ffc107&color=000`;
-                                    }}
-                                />
+                                {person.image ? (
+                                    <img 
+                                        src={person.image} 
+                                        alt={person.name}
+                                        className="w-full h-full object-cover grayscale group-hover:grayscale-0"
+                                        onError={(e) => {
+                                            e.target.src = `https://ui-avatars.com/api/?name=${person.name}&size=300&background=ffc107&color=000`;
+                                        }}
+                                    />
+                                ) : (
+                                    // No photo yet: initials instead of a request for a missing file
+                                    <div
+                                        aria-hidden="true"
+                                        className="w-full h-full flex items-center justify-center bg-primary text-black font-display text-5xl font-bold uppercase"
+                                    >
+                                        {person.name.slice(0, 2)}
+                                    </div>
+                                )}
                             </div>
                             <div className="absolute -bottom-2 -right-2 bg-primary text-black p-1.5 rounded-full shadow-sm">
                                 <ShieldCheck className="w-4 h-4" />
