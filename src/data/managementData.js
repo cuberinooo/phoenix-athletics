@@ -34,6 +34,9 @@ export const managementData = [
       de: 'Schatzmeister',
       en: 'Treasurer'
     },
+    image: '/assets/gexxe.jpg',
+    // Zoom in on the face, which sits high and left of centre in this photo
+    imageStyle: { objectPosition: '50% 0%', transform: 'scale(1.7)', transformOrigin: '35% 38%' },
     description: {
       de: 'Günther kümmert sich als Schatzmeister um die Finanzen des Vereins.',
       en: 'As treasurer, Günther looks after the club’s finances.'

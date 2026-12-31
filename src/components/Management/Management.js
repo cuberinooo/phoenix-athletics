@@ -35,6 +35,7 @@ const Management = ({ t }) => {
                                     <img 
                                         src={person.image} 
                                         alt={person.name}
+                                        style={person.imageStyle}
                                         className="w-full h-full object-cover grayscale group-hover:grayscale-0"
                                         onError={(e) => {
                                             e.target.src = `https://ui-avatars.com/api/?name=${person.name}&size=300&background=ffc107&color=000`;
