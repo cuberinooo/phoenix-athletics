@@ -71,7 +71,6 @@ export default function Imprint() {
                                     <ul className="list-none space-y-1 pt-2">
                                         <li>1. Vorsitzende: Viola Hentrich</li>
                                         <li>2. Vorsitzende: Sabrina Ng</li>
-                                        <li>Weitere vertretungsberechtigte Vorstandsmitglieder: David Baum</li>
                                     </ul>
                                 </div>
                             </div>

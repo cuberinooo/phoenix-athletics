@@ -29,16 +29,14 @@ export const managementData = [
   },
   {
     id: 3,
-    name: 'David',
+    name: 'Günther',
     title: {
       de: 'Schatzmeister',
       en: 'Treasurer'
     },
     description: {
-      de: 'David hat Bock auf Sport – am liebsten mit netten Leuten zusammen. Und das gibt es bei Phoenix Athletics. ' +
-          'Ihm gefällt sehr, was die Gründer*innen des Vereins auf die Beine gestellt haben. Deshalb will er nicht nur an den Trainings teilnehmen, sondern aktiv helfen, den Verein weiterzuentwickeln. Daher engagiert sich David als Kassenwart.',
-      en: 'David enjoys being active – preferably together with nice people. And that’s exactly what Phoenix Athletics offers. ' +
-          'He really likes what the founders of the club have built. That’s why he doesn’t just want to take part in the training sessions, but also actively help develop the club further. For this reason, David is involved as the club’s treasurer.'
+      de: 'Günther kümmert sich als Schatzmeister um die Finanzen des Vereins.',
+      en: 'As treasurer, Günther looks after the club’s finances.'
     }
   },
 ];
